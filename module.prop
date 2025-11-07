@@ -1,0 +1,6 @@
+id=fastcharge-safe-ksu
+name=FastCharge Safe 33W (KernelSU compatible)
+version=1.0
+versionCode=1
+author=github@x1337cn
+description=Enable 33W safe fast charging automatically on boot. Compatible with KernelSU (SukiSU) and Magisk.
